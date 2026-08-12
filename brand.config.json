@@ -1,97 +1,26 @@
 {
-    "brand_name": "YourBrand",
-    "brand_domain": "yourbrand.com",
-    "brand_hostname": {
-        "staging": "staging.yourbrand.com/dashboard",
-        "production": "yourbrand.com/dashboard"
-    },
-    "domain_name": "YourBrand.com",
+    "brand_name": "PROD B TRADER",
+    "brand_domain": "prodbtrader.site",
+    "brand_hostname": {"staging": "staging.prodbtrader.site", "production": "prodbtrader.site"},
+    "domain_name": "prodbtrader.site",
     "colors": {
-        "primary": "#3b82f6",
-        "secondary": "#64748b",
-        "tertiary": "#8b5cf6",
-        "success": "#10b981",
-        "danger": "#ef4444",
-        "warning": "#f59e0b",
-        "info": "#0ea5e9",
-        "neutral": "#6b7280",
-        "black": "#0f172a",
-        "white": "#ffffff",
-        "grey": {
-            "50": "#f8fafc",
-            "100": "#f1f5f9",
-            "200": "#e2e8f0",
-            "300": "#cbd5e1",
-            "400": "#94a3b8",
-            "500": "#64748b",
-            "600": "#475569",
-            "700": "#334155",
-            "800": "#1e293b",
-            "900": "#0f172a"
-        }
+        "primary": "#059669", "secondary": "#0f172a", "tertiary": "#6d28d9", "success": "#10b981",
+        "danger": "#ef4e43", "warning": "#f59e0b", "info": "#1597d4", "neutral": "#64748b",
+        "black": "#0b1218", "white": "#ffffff",
+        "grey": {"50": "#f8fafc", "100": "#f1f5f9", "200": "#e2e8f0", "300": "#cbd5e1", "400": "#94a3b8", "500": "#64748b", "600": "#475569", "700": "#334155", "800": "#1f2937", "900": "#111827"}
     },
     "typography": {
-        "font_family": {
-            "primary": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
-            "secondary": "Georgia, 'Times New Roman', Times, serif",
-            "monospace": "'Courier New', Courier, monospace"
-        },
-        "font_sizes": {
-            "xs": "0.75rem",
-            "sm": "0.875rem",
-            "base": "1rem",
-            "lg": "1.125rem",
-            "xl": "1.25rem",
-            "2xl": "1.5rem",
-            "3xl": "1.875rem",
-            "4xl": "2.25rem"
-        }
+        "font_family": {"primary": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif", "secondary": "Georgia, 'Times New Roman', Times, serif", "monospace": "'SFMono-Regular', Consolas, 'Liberation Mono', monospace"},
+        "font_sizes": {"xs": "0.75rem", "sm": "0.875rem", "base": "1rem", "lg": "1.125rem", "xl": "1.25rem", "2xl": "1.5rem", "3xl": "1.875rem", "4xl": "2.25rem"}
     },
-    "color_variants": {
-        "light_variants": [100, 200, 300, 400, 500],
-        "dark_variants": [600, 700, 800, 900],
-        "opacity_variants": [10, 20, 30, 40, 50, 60, 70, 80, 90]
-    },
-    "theme_config": {
-        "enable_dynamic_themes": true,
-        "auto_generate_variants": true,
-        "css_variable_prefix": "--brand"
-    },
+    "color_variants": {"light_variants": [100,200,300,400,500], "dark_variants": [600,700,800,900], "opacity_variants": [10,20,30,40,50,60,70,80,90]},
+    "theme_config": {"enable_dynamic_themes": true, "auto_generate_variants": true, "css_variable_prefix": "--brand"},
     "platform": {
-        "name": "Trading Bot",
-        "logo": {
-            "type": "component",
-            "component_name": "BrandLogo",
-            "alt_text": "Trading Bot",
-            "link_url": "/",
-            "show_text": false,
-            "text": "Trading Bot"
-        },
-        "footer": {
-            "enable_language_settings": false,
-            "enable_theme_toggle": false
-        },
-        "hostname": {
-            "production": {
-                "com": "bot.yourbrand.com"
-            },
-            "staging": {
-                "com": "staging-bot.yourbrand.com"
-            }
-        },
-        "auth2_url": {
-            "production": "https://auth.deriv.com/oauth2/",
-            "staging": "https://staging-auth.deriv.com/oauth2/"
-        },
-        "derivws": {
-            "url": {
-                "staging": "https://staging-api.derivws.com/trading/v1/",
-                "production": "https://api.derivws.com/trading/v1/"
-            },
-            "directories": {
-                "options": "options/",
-                "derivatives": "derivatives/"
-            }
-        }
+        "name": "PROD B TRADER",
+        "logo": {"type": "component", "component_name": "BrandLogo", "alt_text": "PROD B TRADER", "link_url": "/", "show_text": true, "text": "PROD B TRADER"},
+        "footer": {"enable_language_settings": false, "enable_theme_toggle": false},
+        "hostname": {"production": {"com": "prodbtrader.site"}, "staging": {"com": "staging.prodbtrader.site"}},
+        "auth2_url": {"production": "https://auth.deriv.com/oauth2/", "staging": "https://staging-auth.deriv.com/oauth2/"},
+        "derivws": {"url": {"staging": "https://staging-api.derivws.com/trading/v1/", "production": "https://api.derivws.com/trading/v1/"}, "directories": {"options": "options/", "derivatives": "derivatives/"}}
     }
 }
